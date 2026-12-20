@@ -4,19 +4,19 @@
     "url": "https://www.jadrolinija.hr/",
     "icon": "https://icons.duckduckgo.com/ip3/www.jadrolinija.hr.ico",
     "slug": "jadrolinija",
-    "status": "up",
-    "uptime": "98.60%",
+    "status": "down",
+    "uptime": "98.64%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "89.92%",
     "uptimeMonth": "97.68%",
-    "uptimeYear": "98.37%",
+    "uptimeYear": "98.41%",
     "time": 1260,
     "timeDay": 1441,
-    "timeWeek": 1310,
-    "timeMonth": 1229,
-    "timeYear": 1264,
+    "timeWeek": 1336,
+    "timeMonth": 1232,
+    "timeYear": 1265,
     "dailyMinutesDown": {
-      "2026-06-08": 303,
+      "2026-06-08": 99,
       "2026-06-09": 103,
       "2026-06-10": 311,
       "2026-06-11": 490,
@@ -67,7 +67,8 @@
       "2026-11-04": 24,
       "2026-12-16": 445,
       "2026-12-17": 207,
-      "2026-12-18": 365
+      "2026-12-18": 365,
+      "2026-12-20": 0
     }
   }
 ]
